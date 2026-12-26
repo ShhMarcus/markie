@@ -1,4 +1,4 @@
-# Upstream methods included in Marcus Reads
+# Upstream methods included in Markie
 The combined skill adds original rhetorical analysis, author-context, evidence and tutoring instructions. The two upstream methodologies below are included as byte-identical Markdown, renamed from SKILL.md to method.md inside the reference tree to avoid accidental discovery as independent skills. Their own adjacent reference files are preserved. No scripts, plugin manifests, hooks, credentials, or dependency installers were bundled.
 
 Repository: https://github.com/alirezarezvani/claude-skills
